@@ -4,15 +4,21 @@
   "trailingSlash": false,
   "redirects": [
     {
-      "source": "/:path*",
-      "has": [{ "type": "host", "value": "www.clyvexa.in" }],
-      "destination": "https://clyvexa.in/:path*",
+      "source": "/",
+      "has": [{ "type": "host", "value": "clyvexa-ten.vercel.app" }],
+      "destination": "https://clyvexa.in/",
       "permanent": true
     },
     {
       "source": "/:path*",
       "has": [{ "type": "host", "value": "clyvexa-ten.vercel.app" }],
       "destination": "https://clyvexa.in/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [{ "type": "host", "value": "www.clyvexa-ten.vercel.app" }],
+      "destination": "https://clyvexa.in/",
       "permanent": true
     },
     {
