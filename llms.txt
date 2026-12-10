@@ -12,12 +12,12 @@
 
 ## Pages
 
-- [Home](https://clyvexa.in/): Company overview, services, capabilities, industries served
-- [Services](https://clyvexa.in/services): Website Development, AI Chatbots, AI Agents, Voice Bots, Mobile Applications, Cloud Solutions — with pricing and process
-- [About](https://clyvexa.in/about): Mission, vision, values, and founder profile of Er. Debadattaa Jena
-- [Contact](https://clyvexa.in/contact): Consultation booking, business hours, FAQ
-- [Privacy Policy](https://clyvexa.in/privacy)
-- [Terms of Service](https://clyvexa.in/terms)
+- [Home](https://www.clyvexa.in/): Company overview, services, capabilities, industries served
+- [Services](https://www.clyvexa.in/services): Website Development, AI Chatbots, AI Agents, Voice Bots, Mobile Applications, Cloud Solutions — with pricing and process
+- [About](https://www.clyvexa.in/about): Mission, vision, values, and founder profile of Er. Debadattaa Jena
+- [Contact](https://www.clyvexa.in/contact): Consultation booking, business hours, FAQ
+- [Privacy Policy](https://www.clyvexa.in/privacy)
+- [Terms of Service](https://www.clyvexa.in/terms)
 
 ## Services
 
@@ -46,4 +46,4 @@
 ## Schema
 
 - Structured data (JSON-LD) is available on every page: Organization, Person (founder), and WebSite site-wide, Service offers on home and services, FAQPage on contact, and BreadcrumbList on subpages
-- Sitemap: https://clyvexa.in/sitemap.xml
+- Sitemap: https://www.clyvexa.in/sitemap.xml

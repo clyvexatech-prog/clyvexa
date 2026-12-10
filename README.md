@@ -31,7 +31,7 @@ A professional static website for CLYVEXA, an AI and software solutions company.
 
 ## Live Deployment
 
-- **Website URL:** [https://clyvexa.in](https://clyvexa.in)
+- **Website URL:** [https://www.clyvexa.in](https://www.clyvexa.in)
 
 ## Contact
 
