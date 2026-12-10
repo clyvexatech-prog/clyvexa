@@ -1,5 +1,7 @@
 /* ===== CLYVEXA — Advanced UI JS ===== */
 
+var prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
 /* --- Splash Screen --- */
 (function() {
   var splash = document.getElementById('splash-screen');
@@ -32,7 +34,7 @@
 /* --- Particles --- */
 (function() {
   var canvas = document.getElementById('particles');
-  if (!canvas) return;
+  if (!canvas || prefersReducedMotion) return;
   var ctx = canvas.getContext('2d');
   var particles = [];
   var count = window.innerWidth < 768 ? 25 : 50;
@@ -88,7 +90,7 @@
 
 /* --- Custom Cursor --- */
 (function() {
-  if (window.innerWidth < 768) return;
+  if (window.innerWidth < 768 || prefersReducedMotion) return;
   var dot = document.createElement('div');
   dot.className = 'cursor-dot';
   var ring = document.createElement('div');
@@ -225,6 +227,7 @@ document.addEventListener('DOMContentLoaded', function() {
   if (rotatingEl) {
     var texts = ['Starting Our Journey', 'Building Intelligent Solutions', 'Innovating with AI', 'Ready to Scale Together'];
     var idx = 0;
+    if (prefersReducedMotion) return;
     setInterval(function() {
       rotatingEl.style.opacity = '0';
       rotatingEl.style.transform = 'translateY(8px)';
@@ -265,7 +268,7 @@ document.addEventListener('DOMContentLoaded', function() {
   }
 
   /* --- 3D Tilt on Cards --- */
-  if (window.innerWidth > 768) {
+  if (window.innerWidth > 768 && !prefersReducedMotion) {
     var cards = document.querySelectorAll('.card, .value-card, .stat-card, .mission-card, .contact-card, .faq-item, .team-card');
     cards.forEach(function(card) {
       card.addEventListener('mousemove', function(e) {
@@ -285,7 +288,7 @@ document.addEventListener('DOMContentLoaded', function() {
   }
 
   /* --- Magnetic Buttons --- */
-  if (window.innerWidth > 768) {
+  if (window.innerWidth > 768 && !prefersReducedMotion) {
     var magneticEls = document.querySelectorAll('.btn, .theme-toggle, .footer-social a');
     magneticEls.forEach(function(el) {
       el.addEventListener('mousemove', function(e) {
