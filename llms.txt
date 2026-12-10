@@ -12,12 +12,12 @@
 
 ## Pages
 
-- [Home](https://clyvexa-ten.vercel.app/): Company overview, services, capabilities, industries served
-- [Services](https://clyvexa-ten.vercel.app/services): Website Development, AI Chatbots, AI Agents, Voice Bots, Mobile Applications, Cloud Solutions — with pricing and process
-- [About](https://clyvexa-ten.vercel.app/about): Mission, vision, values, and founder profile of Er. Debadattaa Jena
-- [Contact](https://clyvexa-ten.vercel.app/contact): Consultation booking, business hours, FAQ
-- [Privacy Policy](https://clyvexa-ten.vercel.app/privacy)
-- [Terms of Service](https://clyvexa-ten.vercel.app/terms)
+- [Home](https://clyvexa.in/): Company overview, services, capabilities, industries served
+- [Services](https://clyvexa.in/services): Website Development, AI Chatbots, AI Agents, Voice Bots, Mobile Applications, Cloud Solutions — with pricing and process
+- [About](https://clyvexa.in/about): Mission, vision, values, and founder profile of Er. Debadattaa Jena
+- [Contact](https://clyvexa.in/contact): Consultation booking, business hours, FAQ
+- [Privacy Policy](https://clyvexa.in/privacy)
+- [Terms of Service](https://clyvexa.in/terms)
 
 ## Services
 
@@ -38,7 +38,7 @@
 
 ## Company — Key Facts
 
-- LinkedIn (Company): https://www.linkedin.com/company/clyvexa/
+- LinkedIn (Company): https://www.linkedin.com/company/143591056
 - Instagram: https://www.instagram.com/clyvexa.tech/
 - Facebook: https://www.facebook.com/clyvexa.tech/
 - GitHub Organization: https://github.com/clyvexatech-prog
@@ -46,4 +46,4 @@
 ## Schema
 
 - Structured data (JSON-LD) is available on every page: Organization, Person (founder), and WebSite site-wide, Service offers on home and services, FAQPage on contact, and BreadcrumbList on subpages
-- Sitemap: https://clyvexa-ten.vercel.app/sitemap.xml
+- Sitemap: https://clyvexa.in/sitemap.xml
