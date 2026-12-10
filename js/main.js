@@ -333,8 +333,10 @@ document.addEventListener('DOMContentLoaded', function() {
 
     if (target === currentRoute) {
       a.classList.add('active');
+      a.setAttribute('aria-current', 'page');
     } else {
       a.classList.remove('active');
+      a.removeAttribute('aria-current');
     }
   });
 
