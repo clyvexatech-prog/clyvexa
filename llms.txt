@@ -45,5 +45,5 @@
 
 ## Schema
 
-- Structured data (JSON-LD) is available on every page: Organization and Person (founder) site-wide, plus WebSite on home, Service offers on services, FAQPage on contact, and BreadcrumbList on subpages
+- Structured data (JSON-LD) is available on every page: Organization, Person (founder), and WebSite site-wide, Service offers on home and services, FAQPage on contact, and BreadcrumbList on subpages
 - Sitemap: https://clyvexa-ten.vercel.app/sitemap.xml
